@@ -28,4 +28,10 @@ class CalculatorTest {
 
     @Test
     void solver() {assertEquals(67, c.solver());}
+
+    @Test
+    void solverZimina() {
+        Calculator calculator = new Calculator();
+        org.junit.jupiter.api.Assertions.assertEquals(67, calculator.solverZimina());
+    }
 }
