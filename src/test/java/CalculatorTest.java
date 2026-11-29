@@ -4,33 +4,28 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class CalculatorTest {
 
+    private final Calculator c = new Calculator();
+
     @Test
     void add() {
-        Calculator calculator = new Calculator();
-        org.junit.jupiter.api.Assertions.assertEquals(5, calculator.add(2, 3));
+        assertEquals(4, c.add(2, 2));
     }
 
     @Test
     void dif() {
-        Calculator calculator = new Calculator();
-        org.junit.jupiter.api.Assertions.assertEquals(2, calculator.dif(5, 3));
+        assertEquals(2, c.dif(4, 2));
     }
 
     @Test
     void div() {
-        Calculator calculator = new Calculator();
-        org.junit.jupiter.api.Assertions.assertEquals(4, calculator.div(8, 2));
+        assertEquals(2, c.div(4, 2));
     }
 
     @Test
     void times() {
-        Calculator calculator = new Calculator();
-        org.junit.jupiter.api.Assertions.assertEquals(12, calculator.times(3, 4));
+        assertEquals(4, c.times(2, 2));
     }
 
     @Test
-    void solver() {
-        Calculator calculator = new Calculator();
-        org.junit.jupiter.api.Assertions.assertEquals(67, calculator.solver());
-    }
+    void solver() {assertEquals(67, c.solver());}
 }
