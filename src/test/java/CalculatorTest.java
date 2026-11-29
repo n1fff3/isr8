@@ -6,26 +6,31 @@ class CalculatorTest {
 
     @Test
     void add() {
-        //TODO inser your realisation in test-method add
+        Calculator calculator = new Calculator();
+        org.junit.jupiter.api.Assertions.assertEquals(5, calculator.add(2, 3));
     }
 
     @Test
     void dif() {
-        //TODO inser your realisation in test-method dif
+        Calculator calculator = new Calculator();
+        org.junit.jupiter.api.Assertions.assertEquals(2, calculator.dif(5, 3));
     }
 
     @Test
     void div() {
-        //TODO inser your realisation in test-method div
+        Calculator calculator = new Calculator();
+        org.junit.jupiter.api.Assertions.assertEquals(4, calculator.div(8, 2));
     }
 
     @Test
     void times() {
-        //TODO inser your realisation in test-method times
+        Calculator calculator = new Calculator();
+        org.junit.jupiter.api.Assertions.assertEquals(12, calculator.times(3, 4));
     }
 
     @Test
     void solver() {
-        //TODO inser your realisation in test-method solver
+        Calculator calculator = new Calculator();
+        org.junit.jupiter.api.Assertions.assertEquals(67, calculator.solver());
     }
 }
